@@ -7,7 +7,7 @@ import { dirname, resolve } from "node:path";
 const rootDir = dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
-  base: "/My-Portfolio/",
+  base: process.env.VERCEL ? "/" : "/My-Portfolio/",
   plugins: [react(), tailwindcss()],
   root: resolve(rootDir, "app"),
   build: {
