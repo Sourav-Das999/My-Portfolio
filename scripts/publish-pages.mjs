@@ -15,6 +15,10 @@ const assetsDir = resolve(rootDir, "assets");
 rmSync(assetsDir, { recursive: true, force: true });
 mkdirSync(assetsDir, { recursive: true });
 cpSync(resolve(distDir, "assets"), assetsDir, { recursive: true });
+cpSync(
+  resolve(distDir, "Sourav_Das_Frontend_Developer_Resume.pdf"),
+  resolve(rootDir, "Sourav_Das_Frontend_Developer_Resume.pdf"),
+);
 const indexHtml = readFileSync(resolve(distDir, "index.html"), "utf8").replace(
   /\r\n?/g,
   "\n",

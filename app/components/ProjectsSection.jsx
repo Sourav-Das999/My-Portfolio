@@ -13,8 +13,8 @@ const projects = [
     imageWidth: 1903,
     imageHeight: 999,
     description:
-      "A modern personal portfolio built to highlight services, projects, resume details, and professional branding through a clean, responsive interface.",
-    tags: ["Portfolio UI", "Responsive Design"],
+      "A responsive React portfolio with 10+ modular components and scroll-reveal animations. Asset and CSS optimization helped achieve a 95+ Lighthouse performance score across mobile and desktop.",
+    tags: ["React.js", "Tailwind CSS", "95+ Lighthouse"],
     href: "https://protfolio-website-1-hf4x1dzbf-souravdas2087-3426.vercel.app",
     gradient: "from-brand-500/40 to-cyan-500/20",
   },
@@ -24,8 +24,9 @@ const projects = [
     alt: "Preview of the Evenza business website",
     imageWidth: 1902,
     imageHeight: 999,
-    description: "A modern website with a polished visual style and responsive layout.",
-    tags: ["Business Website", "Responsive Design"],
+    description:
+      "Built 8+ modular sections and interactive, state-driven UI with JavaScript and Tailwind CSS. Asset delivery improvements reduced initial page-load time by 35%.",
+    tags: ["JavaScript ES6+", "Tailwind CSS", "Vercel"],
     href: "https://evenza-website.vercel.app/",
     gradient: "from-violet-500/30 to-fuchsia-500/20",
   },

@@ -7,23 +7,23 @@ import "./style.css";
 
 const skills = [
   {
-    title: "Core Frontend",
-    description: "HTML, CSS, JavaScript, React, Next.js",
+    title: "Frontend",
+    description: "React.js, JavaScript (ES6+), HTML5, CSS3",
     iconPath: "M10 20l4-16m-6 6l-4 4 4 4m12-8l4 4-4 4",
   },
   {
-    title: "Styling",
-    description: "Tailwind CSS, modern UI, responsive layouts",
+    title: "UI/UX & Accessibility",
+    description: "Tailwind CSS, Figma-to-code, responsive UI, WCAG",
     iconPath: "M7 21a4 4 0 01-4-4V5a2 2 0 012-2h10a2 2 0 012 2v12a4 4 0 01-4 4H7z",
   },
   {
-    title: "UX & Performance",
-    description: "Accessibility, optimization, motion, user flow",
+    title: "Performance",
+    description: "Core Web Vitals, Lighthouse, browser compatibility",
     iconPath: "M4 6h16M4 12h16M4 18h16",
   },
   {
     title: "Workflow",
-    description: "Git, Vite, component-based architecture, testing",
+    description: "Git/GitHub, Vite, REST APIs, Vercel, Chrome DevTools",
     iconPath: "M13 10V3L4 14h7v7l9-11h-7z",
   },
 ];
@@ -75,11 +75,12 @@ export default function App() {
               Thoughtful interfaces. Built to make an impact.
             </h1>
             <p className="mt-4 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">
-              I create polished, responsive web experiences that help ambitious
-              brands stand out and connect with their audience.
+              I’m an NSDA-certified frontend developer building accessible,
+              responsive React experiences with a focus on polished UI and
+              performance.
             </p>
 
-            <div className="mt-7 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row sm:gap-4">
+            <div className="mt-7 flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-4">
               <a
                 href="#projects"
                 className="hero-primary-cta inline-flex min-h-12 items-center justify-center rounded-full px-7 py-3 font-semibold text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020817]"
@@ -91,6 +92,14 @@ export default function App() {
                 className="hero-secondary-cta inline-flex min-h-12 items-center justify-center rounded-full border px-7 py-3 font-semibold text-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020817]"
               >
                 Contact Me
+              </a>
+              <a
+                href={`${import.meta.env.BASE_URL}Sourav_Das_Frontend_Developer_Resume.pdf`}
+                download="Sourav_Das_Frontend_Developer_Resume.pdf"
+                className="hero-secondary-cta inline-flex min-h-12 items-center justify-center rounded-full border px-7 py-3 font-semibold text-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#020817]"
+                aria-label="Download Sourav Das's resume as a PDF"
+              >
+                Download Resume
               </a>
             </div>
 
@@ -132,15 +141,15 @@ export default function App() {
               </div>
               <div className="space-y-4 text-lg leading-8 text-slate-400">
                 <p>
-                  I specialize in building responsive, accessible interfaces
-                  with React, Tailwind CSS, and modern frontend tooling. I focus
-                  on performance, clarity, and the details that make products
-                  feel refined.
+                  I’m an NSDA-certified frontend web developer specializing in
+                  React.js, JavaScript, and Tailwind CSS. I build responsive,
+                  accessible interfaces and turn Figma designs into polished
+                  experiences.
                 </p>
                 <p>
-                  I also hold an NSDA certification and am steadily expanding my
-                  skills to grow from frontend development into full-stack
-                  development.
+                  I’ve built 25+ reusable UI components, integrated REST APIs,
+                  and collaborated in Agile teams. My work has achieved 95+
+                  Lighthouse performance scores across mobile and desktop.
                 </p>
               </div>
             </div>
