@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import portfolioImage from "../../image/protfolio-full.png";
 import evenzaImage from "../../image/evenza-full.png";
 import cleenyImage from "../../image/Cleeny_Website-full.png";
+import abdullahProtfolio from "../../image/abdullah-protfolio.png";
 import coffeeImage from "../../image/Coffee-full.png";
 import nasscorpImage from "../../image/Nasscorp-full.png";
 
@@ -39,6 +40,17 @@ const projects = [
       "A modern website with a polished visual style and responsive layout.",
     tags: ["Business Website", "Responsive Design"],
     href: "https://cleeny-website-sepia.vercel.app/",
+  },
+  {
+    title: "Abdullah Al Hossain Portfolio Website",
+    image: abdullahProtfolio,
+    alt: "Preview of Abdullah Al Hossain's portfolio website",
+    imageWidth: 1901,
+    imageHeight: 993,
+    description:
+      "Built a responsive personal portfolio website for digital marketer Abdullah Al Hossain using React, Tailwind CSS, and Framer Motion, featuring smooth scroll animations and dark/light mode support.",
+    tags: ["Portfolio Website", "Responsive Design"],
+    href: "https://abdullah-protfolio-drab.vercel.app/",
   },
   {
     title: "Coffee Website",
@@ -99,8 +111,8 @@ export default function ProjectsSection() {
           />
 
           <p className="mt-4 leading-relaxed text-slate-300">
-            This section brings together selected web projects and practical builds
-            that reflect my frontend craft.
+            This section brings together selected web projects and practical
+            builds that reflect my frontend craft.
           </p>
         </motion.div>
 
