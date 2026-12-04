@@ -7,14 +7,14 @@ const ContactSection = lazy(() => import("./ContactSection.jsx"));
 const sections = [
   {
     id: "projects",
-    label: "Projects",
-    title: "Selected work that reflects my style and craft.",
+    label: "04. MY WORK & PROJECTS",
+    title: "Selected Work That Reflects My Style and Craft.",
     Component: ProjectsSection,
   },
   {
     id: "contact",
-    label: "Contact",
-    title: "Let’s build something great together.",
+    label: "05. CONTACT & CONNECT",
+    title: "Let’s Build Something Great Together.",
     Component: ContactSection,
   },
 ];
@@ -23,24 +23,27 @@ function SectionFallback({ id, label, title }) {
   return (
     <motion.section
       id={id}
-      className="mx-auto max-w-6xl px-6 py-16 lg:px-8"
+      className="mx-auto max-w-6xl px-6 py-24"
       aria-labelledby={`${id}-heading`}
       aria-busy="true"
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ once: false, amount: 0.2 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
       <div className="mb-10">
-        <p className="text-sm font-semibold uppercase tracking-[0.3em] text-brand-400">
+        <p className="text-xs font-bold tracking-[0.2em] text-[#7dd3fc] uppercase">
           {label}
         </p>
         <h2 id={`${id}-heading`} className="mt-3 text-3xl font-bold text-white">
           {title}
         </h2>
       </div>
-      <div className="section-loading" role="status">
-        <span className="section-loading__spinner" aria-hidden="true" />
+      <div className="grid min-h-64 place-items-center" role="status">
+        <span
+          className="h-7 w-7 animate-spin rounded-full border-[3px] border-slate-400/30 border-t-[#7dd3fc]"
+          aria-hidden="true"
+        />
         <span className="sr-only">Loading {label} section</span>
       </div>
     </motion.section>
