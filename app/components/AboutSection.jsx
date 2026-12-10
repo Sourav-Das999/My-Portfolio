@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import aboutImage from "../../image/Protfolio-about.png";
+const baseImageUrl = `${import.meta.env.BASE_URL}image/`;
 
 const revealParagraph = {
   hidden: { opacity: 0, y: 24 },
@@ -34,14 +34,14 @@ export default function AboutSection() {
         <motion.div
           initial={{ opacity: 0, x: -60, scale: 0.96 }}
           whileInView={{ opacity: 1, x: 0, scale: 1 }}
-          viewport={{ once: false, amount: 0.25 }}
+          viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           whileHover={{ y: -6 }}
           className="group md:col-span-5"
         >
           <div className="overflow-hidden rounded-md border-b-[6px] border-[#008cff] bg-[#09152b] shadow-lg transition-shadow duration-300 group-hover:shadow-2xl">
             <img
-              src={aboutImage}
+              src={`${baseImageUrl}Protfolio-about.png`}
               alt="About Sourav Das"
               className="h-[360px] w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
@@ -52,7 +52,7 @@ export default function AboutSection() {
           <motion.span
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.45 }}
             className="inline-block text-xs font-bold tracking-[0.2em] text-[#7dd3fc] uppercase"
           >
@@ -63,7 +63,7 @@ export default function AboutSection() {
             id="about-heading"
             initial={{ opacity: 0, y: 28 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.55, delay: 0.08 }}
             className="text-3xl leading-snug font-bold text-white md:text-4xl"
           >
@@ -73,7 +73,7 @@ export default function AboutSection() {
           <motion.div
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
-            viewport={{ once: false, amount: 0.3 }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="h-1 w-14 origin-left rounded-full bg-[#008cff]"
           />
@@ -86,7 +86,7 @@ export default function AboutSection() {
                 variants={revealParagraph}
                 initial="hidden"
                 whileInView="visible"
-                viewport={{ once: false, amount: 0.25 }}
+                viewport={{ once: true, amount: 0.25 }}
                 className="leading-relaxed text-slate-300"
               >
                 {line}

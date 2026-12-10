@@ -1,3 +1,4 @@
+// Header.jsx
 import React, { useState } from "react";
 import {
   motion,
@@ -73,15 +74,13 @@ export default function Header() {
     <motion.header
       variants={navVariants}
       initial="hidden"
-      whileInView="visible"
-      viewport={{ once: false, amount: "some" }}
-      animate={
-        isScrolled
-          ? { paddingTop: "0.7rem", paddingBottom: "0.7rem" }
-          : { paddingTop: "1rem", paddingBottom: "1rem" }
-      }
+      animate="visible"
+      style={{
+        paddingTop: isScrolled ? "0.7rem" : "1rem",
+        paddingBottom: isScrolled ? "0.7rem" : "1rem",
+      }}
       transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-      className={`sticky top-0 z-50 transition-colors duration-300 ${
+      className={`sticky top-0 z-50 transition-all duration-300 ${
         isScrolled
           ? "border-b border-[#7dd3fc]/20 bg-[#020817]/90 shadow-md backdrop-blur-lg"
           : "border-b border-white/10 bg-[#020817]/95 backdrop-blur-md"

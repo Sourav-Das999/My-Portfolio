@@ -49,7 +49,7 @@ export default function SkillsSection() {
         <motion.div
           initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.25 }}
+          viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="mb-14 max-w-3xl"
         >
@@ -67,7 +67,7 @@ export default function SkillsSection() {
           <motion.div
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
-            viewport={{ once: false, amount: 0.25 }}
+            viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="mt-3 h-1 w-14 origin-left rounded-full bg-[#008cff]"
           />
@@ -86,7 +86,7 @@ export default function SkillsSection() {
               variants={cardReveal}
               initial="hidden"
               whileInView="visible"
-              viewport={{ once: false, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.2 }}
               whileHover={{ y: -8, scale: 1.015 }}
               className="group relative overflow-hidden rounded-md border-t-4 border-[#008cff] bg-[#0b1730] p-8 shadow-sm transition-shadow duration-300 hover:shadow-xl hover:shadow-black/40"
             >

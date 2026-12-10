@@ -1,11 +1,11 @@
 import React from "react";
 import { motion } from "framer-motion";
-import heroBanner800 from "../../image/portfolio-banner-800.png";
-import heroBanner1672 from "../../image/portfolio-banner-1672.png";
+const baseImageUrl = `${import.meta.env.BASE_URL}image/`;
 
 export default function HeroSection() {
   return (
     <section
+      id="home"
       className="relative flex min-h-[82vh] items-center overflow-hidden bg-gradient-to-r from-[#020817] via-[#07132b] to-[#020817] text-white"
       aria-labelledby="hero-heading"
     >
@@ -47,7 +47,7 @@ export default function HeroSection() {
             </motion.a>
             <motion.a
               whileHover={{ scale: 1.04 }}
-              whileTap={{ scale: 1.04 }}
+              whileTap={{ scale: 0.96 }}
               href="#contact"
               className="rounded border border-slate-400/50 px-7 py-3 font-semibold text-white transition hover:border-[#7dd3fc]"
             >
@@ -75,8 +75,8 @@ export default function HeroSection() {
         >
           <div className="w-full max-w-lg overflow-hidden rounded-2xl border-4 border-[#008cff]/50 bg-[#071124] p-2 shadow-[0_24px_70px_rgba(0,0,0,0.55),0_0_45px_rgba(0,140,255,0.22)] transition-all duration-300 group-hover:border-[#7dd3fc] group-hover:shadow-[0_28px_80px_rgba(0,0,0,0.65),0_0_55px_rgba(0,140,255,0.35)] lg:max-w-none lg:p-2.5">
             <img
-              src={heroBanner1672}
-              srcSet={`${heroBanner800} 800w, ${heroBanner1672} 1672w`}
+              src={`${baseImageUrl}portfolio-banner-1672.png`}
+              srcSet={`${baseImageUrl}portfolio-banner-800.png 800w, ${baseImageUrl}portfolio-banner-1672.png 1672w`}
               sizes="(max-width: 1024px) 100vw, 640px"
               width="1672"
               height="941"

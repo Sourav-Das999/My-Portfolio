@@ -1,16 +1,24 @@
 import React from "react";
 import { motion } from "framer-motion";
-import portfolioImage from "../../image/protfolio-full.png";
-import evenzaImage from "../../image/evenza-full.png";
-import cleenyImage from "../../image/Cleeny_Website-full.png";
-import abdullahProtfolio from "../../image/abdullah-protfolio.png";
-import coffeeImage from "../../image/Coffee-full.png";
-import nasscorpImage from "../../image/Nasscorp-full.png";
+
+const baseImageUrl = `${import.meta.env.BASE_URL}image/`;
 
 const projects = [
   {
+    title: "Exclusive E-Commerce Website",
+    featuredBadge: "1st Full E-Commerce Build",
+    image: `${baseImageUrl}exclusive-full.png`,
+    alt: "Preview of the Exclusive E-Commerce website",
+    imageWidth: 1903,
+    imageHeight: 999,
+    description:
+      "My first full-featured e-commerce web application, built and deployed on Vercel with product browsing, cart flow, and responsive UI.",
+    tags: ["Full E-Commerce", "First Build", "React & UI", "Vercel"],
+    href: "https://exclusive-ecommerce-website-eight.vercel.app/",
+  },
+  {
     title: "Portfolio Website",
-    image: portfolioImage,
+    image: `${baseImageUrl}protfolio-full.png`,
     alt: "Preview of Sourav Das’s personal portfolio website",
     imageWidth: 1903,
     imageHeight: 999,
@@ -21,7 +29,7 @@ const projects = [
   },
   {
     title: "Evenza Website",
-    image: evenzaImage,
+    image: `${baseImageUrl}evenza-full.png`,
     alt: "Preview of the Evenza business website",
     imageWidth: 1902,
     imageHeight: 999,
@@ -32,7 +40,7 @@ const projects = [
   },
   {
     title: "Cleeny Website",
-    image: cleenyImage,
+    image: `${baseImageUrl}Cleeny_Website-full.png`,
     alt: "Preview of the Cleeny website",
     imageWidth: 1901,
     imageHeight: 993,
@@ -43,7 +51,7 @@ const projects = [
   },
   {
     title: "Abdullah Al Hossain Portfolio Website",
-    image: abdullahProtfolio,
+    image: `${baseImageUrl}abdullah-protfolio.png`,
     alt: "Preview of Abdullah Al Hossain's portfolio website",
     imageWidth: 1901,
     imageHeight: 993,
@@ -54,7 +62,7 @@ const projects = [
   },
   {
     title: "Coffee Website",
-    image: coffeeImage,
+    image: `${baseImageUrl}Coffee-full.png`,
     alt: "Preview of the Coffee website landing page",
     imageWidth: 1904,
     imageHeight: 970,
@@ -65,7 +73,7 @@ const projects = [
   },
   {
     title: "Nasscorp",
-    image: nasscorpImage,
+    image: `${baseImageUrl}Nasscorp-full.png`,
     alt: "Preview of the Nasscorp brand website",
     imageWidth: 1903,
     imageHeight: 1002,
@@ -80,14 +88,14 @@ export default function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="overflow-hidden bg-[#060f23] py-24 transition-colors duration-300"
+      className="overflow-hidden bg-[#020817] py-24 transition-colors duration-300"
       aria-labelledby="projects-heading"
     >
       <div className="mx-auto max-w-6xl px-6">
         <motion.div
           initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: false, amount: 0.25 }}
+          viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.6 }}
           className="mb-14 max-w-3xl"
         >
@@ -105,7 +113,7 @@ export default function ProjectsSection() {
           <motion.div
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
-            viewport={{ once: false, amount: 0.25 }}
+            viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.5, delay: 0.15 }}
             className="mt-3 h-1 w-14 origin-left rounded-full bg-[#008cff]"
           />
@@ -122,7 +130,7 @@ export default function ProjectsSection() {
               key={project.title}
               initial={{ opacity: 0, y: 35 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: false, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.2 }}
               transition={{
                 duration: 0.55,
                 delay: (index % 3) * 0.08,
@@ -131,7 +139,7 @@ export default function ProjectsSection() {
               whileHover={{ y: -7 }}
               className="group flex flex-col overflow-hidden rounded-md border-l-4 border-[#008cff] bg-[#0b1730] shadow-sm transition-all duration-300 hover:shadow-xl hover:shadow-black/40"
             >
-              <div className="h-44 w-full overflow-hidden border-b border-white/10 bg-[#020817]">
+              <div className="relative h-44 w-full overflow-hidden border-b border-white/10 bg-[#020817]">
                 <img
                   src={project.image}
                   alt={project.alt}
@@ -141,6 +149,12 @@ export default function ProjectsSection() {
                   decoding="async"
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
+
+                {project.featuredBadge && (
+                  <span className="absolute top-3 right-3 rounded-full bg-[#008cff] px-3 py-1 text-[11px] font-bold text-white shadow">
+                    {project.featuredBadge}
+                  </span>
+                )}
               </div>
 
               <div className="flex flex-1 flex-col p-7">
